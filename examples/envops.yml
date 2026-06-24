@@ -1,0 +1,16 @@
+environments:
+  dev:
+    branch: dev
+    backend_id: lovable-adzoria-dev
+    data_policy: synthetic-or-anonymized
+    promoted_from: feature branches
+  staging:
+    branch: staging
+    backend_id: lovable-adzoria-staging
+    data_policy: anonymized-production-snapshot
+    promoted_from: dev
+  prod:
+    branch: main
+    backend_id: lovable-adzoria-prod
+    data_policy: live-production-only
+    promoted_from: staging

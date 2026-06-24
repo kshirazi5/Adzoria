@@ -1,0 +1,13 @@
+[project]
+name = "adzoria-envops"
+version = "0.1.0"
+description = "Multi-environment workflow toolkit for Lovable Cloud-style apps."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+adzoria-anonymize = "adzoria_envops.anonymizer:main"
+adzoria-env-plan = "adzoria_envops.env_plan:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
